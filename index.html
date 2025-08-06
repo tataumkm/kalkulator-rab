@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kalkulator RAB Usaha</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="container">
+    <h1>💼 Kalkulator RAB Usaha Sederhana</h1>
+    
+    <form id="rab-form">
+      <input type="text" id="item" placeholder="Nama Barang/Jasa" required />
+      <input type="number" id="qty" placeholder="Jumlah" required />
+      <input type="number" id="price" placeholder="Harga Satuan" required />
+      <button type="submit">➕ Tambah</button>
+    </form>
+
+    <table id="rab-table">
+      <thead>
+        <tr>
+          <th>Nama</th>
+          <th>Jumlah</th>
+          <th>Harga Satuan</th>
+          <th>Total</th>
+          <th>Aksi</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <div class="summary">
+      <strong>Total Keseluruhan: Rp <span id="grand-total">0</span></strong>
+    </div>
+
+    <div class="actions">
+      <button onclick="saveData()">💾 Simpan</button>
+      <button onclick="loadData()">📂 Load</button>
+      <button onclick="clearData()">🗑 Hapus Semua</button>
+      <button onclick="exportPDF()">📄 Export PDF</button>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
